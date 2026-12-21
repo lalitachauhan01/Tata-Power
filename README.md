@@ -35,27 +35,29 @@ Raw business data often contains inconsistencies and lacks clear visibility into
 - Data-driven business insights.
 - Interactive reporting and visualization.
 
-## 6. Project Outcomes
+## 6. Dashboard Preview
+
+## 7. Project Outcomes
 - Converted raw data into structured information.
 - Developed meaningful KPIs for performance monitoring.
 - Identified business trends and analytical patterns.
 - Built interactive Excel-based visualizations.
 - Demonstrated an end-to-end data analytics workflow.
 
-## 7. Limitations
+## 8. Limitations
 - Findings depend on the availability and quality of source data.
 - Analysis is restricted to the provided dataset.
 - Excel has scalability limitations for very large datasets.
 - Real-time data integration is outside the current project scope.
 
-## 8. Future Scope
+## 9. Future Scope
 - Develop advanced dashboards using Power BI.
 - Automate data refresh and reporting.
 - Integrate additional business datasets.
 - Introduce forecasting and predictive analytics.
 - Expand analysis for deeper business insights.
 
-## 9. Skills Demonstrated
+## 10. Skills Demonstrated
 - Data Cleaning & Transformation
 - Exploratory Data Analysis (EDA)
 - Data Modelling
