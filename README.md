@@ -37,6 +37,12 @@ Raw business data often contains inconsistencies and lacks clear visibility into
 
 ## 6. Dashboard Preview
 
+The following dashboard provides an interactive view of the key business metrics, performance indicators, and analytical insights derived from the dataset.
+
+
+
+
+
 ## 7. Project Outcomes
 - Converted raw data into structured information.
 - Developed meaningful KPIs for performance monitoring.
