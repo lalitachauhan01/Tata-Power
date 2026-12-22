@@ -39,8 +39,21 @@ Raw business data often contains inconsistencies and lacks clear visibility into
 
 The following dashboard provides an interactive view of the key business metrics, performance indicators, and analytical insights derived from the dataset.
 
+### Dashboard 1 – Performance Overview
 
+<img width="1157" height="557" alt="image" src="https://github.com/user-attachments/assets/0ccd3d80-ae91-42f2-aafe-4827967d815c" />
 
+### Dashboard 2 – Charging Infrastructure
+
+<img width="1059" height="529" alt="image" src="https://github.com/user-attachments/assets/ab55cf16-7bbb-4bae-a4f6-d031e1c0a6b3" />
+
+### Dashboard 3 – Customer Analytics
+
+<img width="1135" height="547" alt="image" src="https://github.com/user-attachments/assets/893977af-9a37-4976-999d-8cf6685e6553" />
+
+### Dashboard 4 – ROI & Investment Analysis
+
+<img width="1108" height="561" alt="image" src="https://github.com/user-attachments/assets/17fd27fe-0b03-4166-bb58-5783f857c60c" />
 
 
 ## 7. Project Outcomes
